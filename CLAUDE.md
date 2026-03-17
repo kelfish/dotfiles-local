@@ -26,7 +26,6 @@ Files named `foo.local` in this repo get symlinked to `~/.foo.local`. The base t
 1. `zshenv.local` — early env (ensures `.zprofile` loads for non-login shells)
 2. `zshrc.local` — main shell config: PATH, pyenv/nvm init, antidote plugin loading, aliases, tool inits (zoxide, direnv, fzf, starship)
 3. `zsh_plugins.txt` — antidote plugin manifest (oh-my-zsh plugins, nvm lazy-loading, completions, syntax highlighting)
-4. `aliases.local` — sourced by thoughtbot's zshrc (overridden by aliases in `zshrc.local`)
 
 ### Secrets management
 
@@ -36,7 +35,6 @@ API keys are stored in macOS Keychain and retrieved at shell init via `security 
 
 - `starship.toml` — referenced via `STARSHIP_CONFIG` env var in `zshrc.local`
 - `ghostty.config` — referenced via Ghostty's `config-file` directive (set up by `setup.sh`)
-- `hammerspoon/` — window management (uses WindowHalfsAndThirds spoon); note: `init.lua` symlink is currently broken (self-referencing)
 
 ### Editor
 
